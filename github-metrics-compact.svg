@@ -21,12 +21,11 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="177.81630600085077" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="177.81630600085077" y="0" width="135.32855468337036" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="313.14486068422116" y="0" width="75.01226346325593" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="388.15712414747713" y="0" width="36.60116161290207" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="424.7582857603792" y="0" width="25.31565637198371" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="450.0739421323629" y="0" width="9.92605786763712" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="178.56932426130473" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="178.56932426130473" y="0" width="143.25534203542506" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="321.8246662967298" y="0" width="70.72753167551933" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="392.55219797224913" y="0" width="34.81008564937563" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="427.3622836216247" y="0" width="32.63771637837525" height="8" fill="#663399"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -58,12 +57,6 @@
                             <path fill="#663399" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
                         CSS
-                    </div>
-                    <div class="field center no-wrap language">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                            <path fill="#b07219" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                        </svg>
-                        Java
                     </div>
                 </div>
             </section>
